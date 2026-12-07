@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+margin:0;
+padding:0;
+box-sizing: border-box;
+font-family: "Roboto", sans-serif;
+
+}
+
+
+header {
+
+margin-top:47px;
+margin-left:42px;
+
+
+}
+
+.link-menu {
+
+    font-weight:600;
+    font-size:34px;
+    line-height: 21px;
+    text-align: center;
+    letter-spacing: 0.875px;
+    margin-right: 32px;
+    cursor:pointer;
+    color:#172330
+  
+
+
+
+}
+
+.button-quem{
+background:rgb(196, 7, 196);
+border:none;
+border-radius:36px;
+width:324px;
+height:71px;
+cursor:pointer;
+font-weight:500;
+font-size:34px;
+line-height:34px;
+letter-spacing:1px;
+color:#ffffff;
+
+
+}
+
+
+
+img{
+    margin: 163px 0 0 121px;
+    display:inline-block;
+    width:790px;px;
+height:990px;
+}
+
+
+div{
+
+display:inline-block;
+margin-left: 84px;
+width: 593px;
+font-size: 120px;
+
+
+}
+
+
+
+
+
+
+h1{
+font-weight:700;
+font-size:92px;
+line-height: 92px;
+letter-spacing:0.596154px;
+color:#a109bb;
+
+
+}
+
+
+
+p {
+font-weight: 400;
+font-size:38px;
+line-height: 43px;
+letter-spacing: 0,5px;
+margin-top: 47px;
+margin-bottom: 0px;
+color: #4B505a;
+
+
+
+}
+
+.button-fale{
+font-weight: bold;
+font-size:62px;
+line-height: 1px;
+letter-spacing:0.5px;
+color:#a109bb;
+cursor:pointer;
+word-spacing: 15px;
+border:none;
+background:transparent;
+margin-top: 0px;
+padding: 0;
+
+
+}
+
+
+
+
+
